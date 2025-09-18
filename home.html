@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/home.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header">
+        <div class="logo">
+          <a href="./home.html">
+            <div class="brand">
+              <div class="cell"></div>
+              <div class="cell"></div>
+              <div class="cell"></div>
+              <div class="cell"></div>
+            </div>
+            <h2>earbeats</h2></a
+          >
+        </div>
+        <nav>
+          <ul>
+            <li>
+              <a href="./index.html">Headphones</a>
+            </li>
+            <li><a href="./earbuds.html">Earbuds</a></li>
+
+            <li><a href="">Support</a></li>
+            <li class="loginBtn"><a href="./login.html">log in</a></li>
+          </ul>
+          <div class="menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <div id="loader">
+      <div class="loader">
+        <div class="div"></div>
+        <div class="div"></div>
+        <div class="div"></div>
+        <div class="div"></div>
+        <div class="div"></div>
+      </div>
+    </div>
+    <section>
+      <div class="container">
+        <div class="hero-section-intro">
+          <h1>
+            Your electronics destination: Shop the latest and greatest gadgets
+          </h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus
+            praesentium saepe commodi beatae, quibusdam sint?
+          </p>
+
+          <a class="startBtn">
+            get started
+            <i class="bx bx-right-arrow-alt"></i>
+          </a>
+
+          <div class="community">
+            <div class="comm-imgs">
+              <div class="img"></div>
+              <div class="img"></div>
+              <div class="img"></div>
+              <div class="img"></div>
+            </div>
+            <div class="info">
+              <h4>300+ happy customers</h4>
+              <div class="rate"><i class="bx bxs-star"></i>6.7 (214 voted)</div>
+            </div>
+          </div>
+        </div>
+        <div class="media">
+          <div class="imgs">
+            <div class="background">
+              <div class="hero-img"></div>
+              <div class="option"></div>
+              <div class="option"></div>
+              <div class="option"></div>
+            </div>
+          </div>
+          <div class="contacts">
+            <div class="icons">
+              <a href=""><i class="bx bxl-whatsapp"></i></a>
+              <a href=""><i class="bx bxl-facebook-circle"></i></a
+              ><a href=""><i class="bx bxl-instagram-alt"></i></a>
+            </div>
+            <div class="line"></div>
+            <span>Contact us</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="./js/main.js"></script>
+    <script>
+      const options = document.querySelectorAll(".option");
+      const heroImg = document.querySelector(".hero-img");
+      const heroUrl = getComputedStyle(heroImg).backgroundImage;
+      const background = document.querySelector(".background");
+      options.forEach((e) => {
+        e.addEventListener("mouseenter", (event) => {
+          let url = getComputedStyle(event.target).backgroundImage;
+          heroImg.style.backgroundImage = url;
+        });
+      });
+
+      background.addEventListener("mouseleave", () => {
+        heroImg.style.backgroundImage = heroUrl;
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+/* .content-list {
+  .item:nth-child(2) {
+    > img {
+      right: -5%;
+    }
+  }
+} */
+
+@media (max-width: 1000px) {
+}

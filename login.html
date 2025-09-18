@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log in</title>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/login.css" />
+  </head>
+  <body>
+    <div id="loader">
+      <div class="loader">
+        <div class="div"></div>
+        <div class="div"></div>
+        <div class="div"></div>
+        <div class="div"></div>
+        <div class="div"></div>
+      </div>
+    </div>
+
+    <header>
+      <div class="header">
+        <div class="logo">
+          <a href="./home.html">
+            <div class="brand">
+              <div class="cell"></div>
+              <div class="cell"></div>
+              <div class="cell"></div>
+              <div class="cell"></div>
+            </div>
+            <h2>earbeats</h2></a
+          >
+        </div>
+        <nav>
+          <ul>
+            <li>
+              <a href="./index.html">Headphones</a>
+            </li>
+            <li><a href="./earbuds.html">Earbuds</a></li>
+
+            <li><a href="">Support</a></li>
+            <li class="loginBtn"><a href="./login.html">log in</a></li>
+          </ul>
+          <div class="menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <div class="login">
+      <div class="form">
+        <form action="login.html" method="post">
+          <h2>Welcome back!</h2>
+          <div class="inputs">
+            <div class="input">
+              <div class="icon">
+                <i class="bx bxs-user"></i>
+              </div>
+              <div class="input-field">
+                <input class="input" type="text" />
+                <h4>username</h4>
+              </div>
+            </div>
+            <div class="input">
+              <div class="icon">
+                <i class="bx bxs-lock-alt"></i>
+              </div>
+              <div class="input-field">
+                <input class="input" type="password" />
+                <h4>password</h4>
+              </div>
+            </div>
+          </div>
+          <a href="">forgot password?</a>
+          <input type="submit" class="btn" value="Login" />
+        </form>
+      </div>
+
+      <span> don't have an account? <a href=""> sign up</a> </span>
+    </div>
+
+    <script src="./js/main.js"></script>
+    <script>
+      const inputs = document.querySelectorAll(".input");
+      inputs.forEach((e) => {
+        e.addEventListener("focus", () => {
+          focus(e);
+        });
+        e.addEventListener("blur", () => {
+          blur(e);
+        });
+      });
+
+      function focus(e) {
+        let parent = e.closest(".input-field");
+        parent.classList.add("focus");
+      }
+      function blur(e) {
+        if (e.value === "") {
+          let parent = e.closest(".input-field");
+          parent.classList.remove("focus");
+        }
+      }
+    </script>
+  </body>
+</html>
